@@ -1,1 +1,1 @@
-Código do Flappy Bird removido de: https://github.com/sourabhv/FlapPyBird
+Código do Flappy Bird tirado de: https://github.com/sourabhv/FlapPyBird
